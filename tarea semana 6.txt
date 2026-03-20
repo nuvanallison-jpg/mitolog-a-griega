@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitología Griega</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f4eefc;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #ba656e !important;
+        }
+
+        /* HEADER */
+        .header-principal {
+            background: linear-gradient(135deg, #bf777c, #ba656e);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        /* CARDS */
+        .card {
+            border: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background-color: #ba656e;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* TABLA */
+        .table thead {
+            background-color: #ba656e;
+            color: white;
+        }
+
+        /* LISTA */
+        .list-group-item:hover {
+            background-color: #ffe6e8;
+            transform: translateX(5px);
+            transition: 0.3s;
+        }
+
+        /* IMAGEN */
+        .imagen-dioses {
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #ba656e;
+            color: white;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">⚡ Mitología Griega</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#dioses">Dioses</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tabla">Tabla</a></li>
+                <li class="nav-item"><a class="nav-link" href="#info">Info</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- HEADER -->
+    <div class="header-principal" id="inicio">
+        <h1>El mundo de la mitología griega</h1>
+        <p class="lead">Descubre dioses, poderes y mitos increíbles</p>
+    </div>
+
+    <!-- ALERT -->
+    <div class="alert alert-light border-start border-5" style="border-color:#ba656e;">
+        <strong>¡Bienvenido!</strong> Esta página presenta información sobre los dioses del Olimpo,
+        sus características y su importancia en la cultura griega.
+    </div>
+
+    <!-- CARD INTRO -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Sobre este sitio</h5>
+            <p>
+                La mitología griega es una de las más importantes de la historia. 
+                En este sitio encontrarás información básica sobre sus dioses principales 
+                y su influencia en la cultura.
+            </p>
+        </div>
+    </div>
+
+    <!-- LISTA -->
+    <div class="card mb-4">
+        <div class="card-header">Temas principales</div>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">⚡ Dioses del Olimpo</li>
+            <li class="list-group-item">🌊 Poderes y dominios</li>
+            <li class="list-group-item">🦉 Símbolos representativos</li>
+        </ul>
+    </div>
+
+    <!-- GRID -->
+    <div class="row">
+
+        <!-- IZQUIERDA -->
+        <div class="col-md-8">
+
+            <!-- DIOSES -->
+            <div class="card mb-4" id="dioses">
+                <div class="card-header">Dioses del Olimpo</div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item">Zeus <span class="badge bg-danger">Rayo</span></li>
+                        <li class="list-group-item">Atenea <span class="badge bg-primary">Sabiduría</span></li>
+                        <li class="list-group-item">Poseidón <span class="badge bg-info">Mar</span></li>
+                        <li class="list-group-item">Hera <span class="badge bg-secondary">Familia</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- TABLA -->
+            <div class="card" id="tabla">
+                <div class="card-header">Tabla de dioses</div>
+                <div class="card-body">
+
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered text-center">
+                            <thead>
+                                <tr>
+                                    <th>Dios</th>
+                                    <th>Dominio</th>
+                                    <th>Símbolo</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Zeus</td>
+                                    <td>Cielo</td>
+                                    <td>Rayo</td>
+                                </tr>
+                                <tr>
+                                    <td>Atenea</td>
+                                    <td>Sabiduría</td>
+                                    <td>Búho</td>
+                                </tr>
+                                <tr>
+                                    <td>Poseidón</td>
+                                    <td>Mar</td>
+                                    <td>Tridente</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- DERECHA -->
+        <div class="col-md-4">
+
+            <div class="card text-center mb-4">
+                <div class="card-body">
+                    <h4>Dioses del Olimpo</h4>
+
+                    <img src="https://i.ibb.co/bRQKfCyQ/5834d973ee8f1d98d9fbc6d348530455.jpg"
+                         class="img-fluid imagen-dioses">
+
+                    <p class="mt-2 text-muted">
+                        Representación artística de los dioses.
+                    </p>
+
+                    <a href="#" class="btn btn-outline-danger">Ver más</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- INFO FINAL -->
+    <div class="card mt-4" id="info">
+        <div class="card-body">
+            <h4>Importancia cultural</h4>
+            <p>
+                La mitología griega ha influido en el arte, la literatura y la cultura moderna,
+                siendo una base importante del pensamiento occidental.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="text-center">
+    <p>Nombre: Allison Nuvan</p>
+    <p>Institución: Skolmi</p>
+    <p>Correo: nuvanallison@gmail.com</p>
+    <span class="badge bg-light text-dark">Hecho con Bootstrap</span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
